@@ -11679,6 +11679,62 @@ p.lead {
     margin-top: 0.5mm;
   }
 }
+@media print and (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+  html,
+  body,
+  .print-cv,
+  .print-cv .print-main {
+    background: #101418;
+    color: #e9edf1;
+  }
+  .print-cv .print-sidebar {
+    background: #0f2a3d;
+    color: #f3f6f8;
+  }
+  .print-cv .print-sidebar h4, .print-cv .print-sidebar .h4,
+  .print-cv .print-sidebar .item-sub strong {
+    color: #ffffff;
+  }
+  .print-cv .print-sidebar h4, .print-cv .print-sidebar .h4 {
+    border-bottom-color: rgba(255, 255, 255, 0.35);
+  }
+  .print-cv .print-sidebar .item-year,
+  .print-cv .print-sidebar .item-sub {
+    color: #c9d6e0;
+  }
+  .print-cv .print-photo img {
+    border-color: #e9edf1;
+  }
+  .print-cv .print-hero h1, .print-cv .print-hero .h1 {
+    color: #ffffff;
+  }
+  .print-cv .print-hero h1 .last, .print-cv .print-hero .h1 .last {
+    color: #8ec3e6;
+  }
+  .print-cv .print-hero h2, .print-cv .print-hero .h2 {
+    color: #b9c6d1;
+  }
+  .print-cv .print-hero .accent {
+    background: #8ec3e6;
+  }
+  .print-cv .print-section h3, .print-cv .print-section .h3 {
+    color: #a9d1ec;
+    border-bottom-color: rgba(255, 255, 255, 0.18);
+  }
+  .print-cv .item-title,
+  .print-cv .print-section p strong {
+    color: #ffffff;
+  }
+  .print-cv .item-year {
+    color: #a9b8c5;
+  }
+  .print-cv .item-sub {
+    color: #c3ced8;
+  }
+}
 @media print {
   #__bs_notify__ {
     display: none !important;
